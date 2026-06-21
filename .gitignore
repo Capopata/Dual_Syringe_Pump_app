@@ -1,0 +1,33 @@
+# Qt Creator and CMake files
+*.user
+*.user.*
+.qtcreator/
+CMakeLists.txt.user
+
+# Build directories
+build/
+build-*/
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake
+CMakeCXXCompilerId.cpp
+
+# Logs and user CSV data
+Log/
+*.log
+*.csv
+flash_log.txt
+
+# Compilations and object files
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+
+# Executables
+*.exe
+*.app
